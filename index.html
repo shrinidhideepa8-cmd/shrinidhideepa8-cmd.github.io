@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shrinidhi S K</title>
+<meta name="description" content="Shrinidhi S K, B.Tech CSBS student at Thiagarajar College of Engineering. Full-stack and machine learning projects, live demos and source code.">
+<meta property="og:title" content="Shrinidhi S K">
+<meta property="og:description" content="Full-stack and machine learning projects by Shrinidhi S K.">
+<meta property="og:image" content="https://shrinidhideepa8-cmd.github.io/assets/photo.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+/* Shrinidhi S K portfolio styles */
+/* VOICE professional and straightforward
+   IDEA a well-set CV turned into a web page
+   PICTURE the project section, each project fully described
+   COLOUR light warm-grey ground, plum #6b2f63, teal #1d7a72, saffron #e3a02f
+   TYPE Manrope for headings, Source Sans 3 for text
+   LAYOUT fixed top nav, header, then sections in one 1080px column with two-column grids where content allows */
+:root{color-scheme:light;--bg:#fbfaf8;--ink:#23202b;--mute:#62606b;--acc:#6b2f63;--panel:#f3f1ee;--line:#e6e1dc;--plum:#6b2f63;--teal:#1d7a72;--saf:#e3a02f;--safd:#a86b0c;--pt:#f5ecf3;--tt:#e6f3f0;--yt:#fcf1dc;--blue:#6b2f63;--blue2:#f5ecf3;--sun:#e3a02f;--coral:#e3a02f;--green:#1d7a72;--pink:#6b2f63;--violet:#6b2f63;--tint:#f6f3ef}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,36px);font-weight:800;margin-bottom:28px}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--sun);margin-top:12px}
+h3{font-size:21px;font-weight:700}
+a{color:var(--acc)}
+p{margin:0 0 14px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,18px)}
+section{padding:clamp(48px,6vw,80px) 0}
+#projects,#experience{background:#f4f1ec}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;min-height:64px}
+nav .logo{font-family:Manrope;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:8px 0}
+nav .links a:hover,nav .links a.on{color:var(--acc)}
+nav .links a.on{box-shadow:inset 0 -2px 0 var(--acc)}
+@media(max-width:640px){nav .links{width:100%;gap:2px 18px;padding-bottom:8px}nav .links a{font-size:15px}}
+.hero{padding:clamp(48px,8vw,100px) 0 clamp(56px,7vw,90px);background:var(--pt);color:var(--ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--tt);right:-140px;top:-180px}
+.hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--yt);left:-90px;bottom:-150px}
+.hero .wrap{position:relative;z-index:1}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .role{display:inline-block;font-family:Manrope;font-weight:700;color:var(--ink);background:var(--sun);border-radius:6px;padding:4px 12px;font-size:16px;margin-bottom:16px}
+.hero h1{font-size:clamp(40px,6vw,60px);font-weight:800}
+.hero p.lead{font-size:20px;color:var(--mute);max-width:32em;margin:20px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
+.btn{border-color:var(--plum)}
+.btn.pri{background:var(--plum);color:#fff}
+.btn.sec{color:var(--plum);background:#fff}
+.btn.sec:hover{background:var(--pt)}
+.btn:hover{filter:brightness(1.08)}
+.card{background:#fff;color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 44px -22px rgba(60,20,55,.35);text-align:left}
+.ptop{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--sun);flex:none}
+.ptop h3{font-size:21px}
+.ptop .r{margin:2px 0 0}
+.card h3{font-size:20px}
+.card .r{color:var(--mute);margin:2px 0 16px;font-size:16px}
+.status{display:inline-flex;align-items:center;gap:8px;background:var(--tt);color:var(--teal);border-radius:20px;padding:4px 12px;font-weight:600;font-size:14px;margin-bottom:16px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.info{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:0;font-size:16px}
+.info dt{color:var(--mute)}
+.info dd{margin:0;font-weight:600}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:22px 10px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font:800 clamp(26px,3.5vw,34px) Manrope,sans-serif;color:var(--acc)}
+.stat:nth-child(2) b{color:var(--teal)}.stat:nth-child(3) b{color:var(--safd)}.stat:nth-child(4) b{color:var(--plum)}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:600px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about .side{background:var(--tt);border-left:5px solid var(--teal);border-radius:12px;padding:24px}
+.about .side h3{font-size:17px;margin-bottom:12px}
+.about .side ul{margin:0;padding-left:20px}
+.about .side li{margin:6px 0}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.proj{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg);transition:box-shadow .2s,transform .2s}
+.proj:hover{box-shadow:0 14px 30px -16px rgba(20,33,61,.35);transform:translateY(-2px)}
+.proj[hidden]{display:none}
+.thumb{height:150px;background:var(--th,#e8efff);border-bottom:1px solid var(--line);display:block}
+.thumb svg{width:100%;height:100%;display:block}
+.pbody{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 26px}
+.tab{min-height:42px;padding:0 18px;border-radius:21px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.proj{border-top:5px solid var(--pc,var(--blue))}
+.proj .when{color:var(--mute);font-size:15px;margin-top:2px}
+.proj p{margin:0}
+.proj ul{margin:0;padding-left:20px}
+.proj li{margin:4px 0}
+.tech{font-size:15px;color:var(--mute)}
+.tech b{color:var(--ink);font-weight:600}
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.plinks a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:7px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.plinks a:hover{border-color:var(--acc);color:var(--acc)}
+.plinks a.live{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.upcoming{margin-top:24px;background:var(--panel);border-radius:12px;padding:24px 26px}
+.upcoming h3{font-size:18px;margin-bottom:10px}
+.upcoming ul{margin:0;padding-left:20px}
+.upcoming li{margin:6px 0}
+@media(max-width:820px){.plist{grid-template-columns:minmax(0,1fr)}}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{background:#fff;border:1px solid var(--line);border-top:5px solid var(--sc);border-radius:12px;padding:22px}
+.sk h3{color:var(--sc)}
+.pills li{background:color-mix(in srgb,var(--sc) 10%,#fff)!important;border-color:color-mix(in srgb,var(--sc) 30%,#fff)!important}
+.sk h3{font-size:17px;margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pills li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 11px;font-size:15px}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.skills{grid-template-columns:minmax(0,1fr)}}
+.xp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,56px)}
+.job{padding:0 0 26px 22px;border-left:2px solid var(--line);position:relative}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--plum);border:3px solid #fff}
+.job:nth-child(2)::before{background:var(--teal)}
+.job{border-left-color:#e3d6df}
+.job:last-child{padding-bottom:0}
+.job .org{color:var(--mute);font-size:16px;margin:2px 0 8px}
+.job p{margin:0}
+.col h3.sub{font-size:19px;margin-bottom:16px}
+.edu{margin-bottom:18px}
+.edu b{display:block;font-family:Manrope;font-weight:700}
+.edu span{color:var(--mute);font-size:16px}
+.col ul{margin:0;padding-left:20px}
+.col li{margin:6px 0}
+@media(max-width:820px){.xp{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--tt);color:var(--ink)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.ct p{font-size:19px;color:var(--mute);margin:0}
+.cards{display:grid;gap:12px}
+.cards a,.cards button{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font:600 17px "Source Sans 3",sans-serif;cursor:pointer;text-align:left}
+.cards a:hover,.cards button:hover{border-color:var(--acc)}
+.cards span{color:var(--mute);font-weight:400;font-size:15px;overflow-wrap:anywhere;text-align:right}
+footer{padding:22px 0;color:var(--mute);font-size:15px;background:var(--bg);border-top:1px solid var(--line)}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav><div class="wrap"><a class="logo" href="#top">Shrinidhi S K</a><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="role">Software Developer · Machine Learning</div>
+      <h1>Shrinidhi S K</h1>
+      <p class="lead">Computer Science and Business Systems student at Thiagarajar College of Engineering, building full-stack web applications and machine learning systems.</p>
+      <div class="btns">
+        <a class="btn pri" href="#projects">View projects</a>
+        <a class="btn sec" href="#contact">Contact me</a>
+        <a class="btn sec" href="https://github.com/shrinidhideepa8-cmd" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <aside class="card" aria-label="Profile summary">
+      <div class="ptop"><img class="photo" src="assets/photo.jpg" alt="Photo of Shrinidhi S K" width="96" height="96"><div><h3>Shrinidhi S K</h3><div class="r">B.Tech CSBS student</div></div></div>
+      <div class="status">Open to internships</div>
+      <dl class="info">
+        <dt>College</dt><dd>Thiagarajar College of Engineering</dd>
+        <dt>Batch</dt><dd>2024 to 2028</dd>
+        <dt>CGPA</dt><dd>8.67 / 10</dd>
+        <dt>Location</dt><dd>Madurai, India</dd>
+        <dt>Focus</dt><dd>Full-stack, ML, FinTech</dd>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>6</b><span>Projects built</span></div>
+  <div class="stat"><b>4</b><span>Live web apps</span></div>
+  <div class="stat"><b>2</b><span>Internships</span></div>
+  <div class="stat"><b>5</b><span>Certifications</span></div>
+</div></div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I am a third-year B.Tech student in Computer Science and Business Systems with a strong interest in full-stack development and applied machine learning.</p>
+        <p>I enjoy taking a project from idea to deployment: designing the data pipeline, training and evaluating models, building the backend API and shipping a clean frontend. Several of my projects are live and publicly available.</p>
+        <p>I have completed internships in AI/ML development at CodeBind Technologies and in pre-sales at Hitachi Systems India, which gave me experience on both the technical and the client-facing side of software.</p>
+        <p>I am currently looking for software engineering and machine learning internship opportunities.</p>
+      </div>
+      <div class="side">
+        <h3>Areas of interest</h3>
+        <ul><li>Full-stack development</li><li>Machine learning and computer vision</li><li>FinTech and fraud detection</li><li>Cloud computing</li><li>Embedded systems and IoT</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="tabs" role="group" aria-label="Filter projects"><button class="tab" data-f="all" aria-pressed="true">All</button><button class="tab" data-f="ml" aria-pressed="false">Machine learning</button><button class="tab" data-f="web" aria-pressed="false">Web development</button><button class="tab" data-f="iot" aria-pressed="false">IoT</button></div>
+    <div class="plist" id="plist">
+<article class="proj" data-k="ml web" style="--th:#f5ecf3;--pc:#6b2f63"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet"><rect x="40" y="25" width="320" height="100" rx="8" fill="#fff" stroke="#ddd3d8"></rect><polyline points="55,105 95,92 135,98 175,70 215,78 255,52 295,58 340,38" fill="none" stroke="#6b2f63" stroke-width="3"></polyline><circle cx="95" cy="92" r="4" fill="#6b2f63"></circle><circle cx="175" cy="70" r="4" fill="#6b2f63"></circle><circle cx="255" cy="52" r="4" fill="#6b2f63"></circle><circle cx="215" cy="78" r="7" fill="#a86b0c"></circle><text x="226" y="96" font-size="12" fill="#a86b0c" font-family="sans-serif">flagged</text></svg></div><div class="pbody">
+<div><h3>Finzen (Fin Guard AI): Real-Time Payment Fraud Detection</h3><div class="when">Independent project · August 2026</div></div>
+<p>A fraud detection system that scores UPI, card and net-banking payments in real time and identifies groups of accounts working together.</p>
+<ul><li>Random Forest model retrained weekly on delayed fraud reports, evaluated on unseen future weeks: 0.938 ROC-AUC, 71% of fraud caught at 96% precision.</li><li>Graph-based fraud ring detection using Louvain community detection, which caught all test fraud rings while active.</li><li>Conformal confidence bands and a drift alarm to flag new fraud patterns.</li></ul>
+<div class="tech"><b>Technologies:</b> Python, Scikit-learn, NetworkX, FastAPI, React</div>
+<div class="plinks"><a class="live" href="https://finzen-web.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shrinidhideepa8-cmd/Finzen" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article>
+<article class="proj" data-k="ml web" style="--th:#e6f3f0;--pc:#1d7a72"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150"><rect x="110" y="14" width="180" height="122" rx="12" fill="#fff" stroke="#ddd3d8" stroke-width="2"></rect><rect x="130" y="30" width="40" height="40" rx="6" fill="#fff" stroke="#1d7a72" stroke-width="2"></rect><circle cx="150" cy="50" r="9" fill="#e3a02f"></circle><rect x="130" y="78" width="40" height="40" rx="6" fill="#1d7a72" stroke="none" stroke-width="2"></rect><rect x="180" y="30" width="40" height="40" rx="6" fill="#1d7a72" stroke="none" stroke-width="2"></rect><rect x="180" y="78" width="40" height="40" rx="6" fill="#1d7a72" stroke="none" stroke-width="2"></rect><rect x="230" y="30" width="40" height="40" rx="6" fill="#1d7a72" stroke="none" stroke-width="2"></rect><rect x="230" y="78" width="40" height="40" rx="6" fill="#fff" stroke="#1d7a72" stroke-width="2"></rect><circle cx="250" cy="98" r="9" fill="#e3a02f"></circle></svg></div><div class="pbody">
+<div><h3>BrainBuddy: Memory Support App for People with Dementia</h3><div class="when">Smart India Hackathon 2026 problem statement · December 2026</div></div>
+<p>A tablet app with gentle memory games for older adults living with dementia, and a dashboard for their carers. Works offline and keeps all data on the device.</p>
+<ul><li>Adaptive games that keep each player at about a 75% success rate, with a frustration guard; in simulation this cut sessions with three misses in a row from 68% to 14%.</li><li>Spaced retrieval with errorless learning for important personal facts: 47% next-day recall in simulation, against 17% for free recall.</li><li>A CUSUM-based trend alert that flags a lasting decline rather than one bad day: 87% of simulated declines caught with 9% false alerts.</li><li>Available in 12 languages, including 11 Indian languages, with read-aloud on every screen. All results are from simulations, not a clinical trial.</li></ul>
+<div class="tech"><b>Technologies:</b> React, Vite, PWA, IndexedDB, Web Speech API, Vitest</div>
+<div class="plinks"><a class="live" href="https://brainbuddy-g35j.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shrinidhideepa8-cmd/BrainBuddy" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article>
+<article class="proj" data-k="web" style="--th:#fcf1dc;--pc:#e3a02f"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150"><rect x="60" y="28" width="280" height="94" rx="8" fill="#fff" stroke="#ddd3d8"></rect><text x="78" y="56" font-size="14" font-family="sans-serif" fill="#23202b" font-weight="700">SkillMatch 86/100</text><g transform="translate(78,70)"><rect width="110" height="14" rx="3" fill="#6b2f63"></rect><rect x="112" width="48" height="14" fill="#1d7a72"></rect><rect x="162" width="34" height="14" fill="#5aa79f"></rect><rect x="198" width="22" height="14" fill="#e3a02f"></rect><rect x="222" width="22" height="14" rx="3" fill="#f2d394"></rect></g><text x="78" y="106" font-size="11" font-family="sans-serif" fill="#55607a">skills · budget · experience · availability · trust</text></svg></div><div class="pbody">
+<div><h3>SkillBridge: Freelance Marketplace</h3><div class="when">Independent project · 2026</div></div>
+<p>A full-stack freelance marketplace with an explainable matching score between freelancers and jobs.</p>
+<ul><li>100-point SkillMatch score across skills, budget, experience, availability and trust, with a clear reason for each part.</li><li>Verified skill badges through server-controlled timed quizzes, and a Bayesian trust score.</li><li>Real-time chat with typing indicators and read receipts; API tests automated in GitHub Actions.</li></ul>
+<div class="tech"><b>Technologies:</b> React, Node.js, Express, PostgreSQL, Socket.IO, JWT</div>
+<div class="plinks"><a class="live" href="https://skillbridge-web-ldyu.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shrinidhideepa8-cmd/skillbridge" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article>
+<article class="proj" data-k="ml web" style="--th:#fcf1dc;--pc:#e3a02f"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150"><rect x="160" y="12" width="80" height="128" rx="12" fill="#fff" stroke="#ddd3d8" stroke-width="2"></rect><rect x="170" y="26" width="60" height="62" rx="4" fill="#f3e3d6"></rect><ellipse cx="200" cy="57" rx="14" ry="11" fill="#8a5a44"></ellipse><ellipse cx="200" cy="57" rx="20" ry="17" fill="none" stroke="#6b2f63" stroke-width="2" stroke-dasharray="4 3"></ellipse><rect x="170" y="98" width="60" height="7" rx="3" fill="#6b2f63"></rect><rect x="170" y="110" width="40" height="7" rx="3" fill="#ddd3d8"></rect></svg></div><div class="pbody">
+<div><h3>Dermalyze: Skin Lesion Screening App</h3><div class="when">Independent project · June 2026</div></div>
+<p>A privacy-focused web app that analyses photos of skin spots entirely on the device.</p>
+<ul><li>MobileNetV2 fine-tuned on the HAM10000 dataset, running in the browser with TensorFlow.js: 81.6% accuracy across 7 lesion types.</li><li>85.7% sensitivity and 0.923 AUC for high-risk lesions, with an uncertainty mode for unclear cases.</li><li>ABCD feature measurements, photo quality checks and an installable offline PWA. For educational use only.</li></ul>
+<div class="tech"><b>Technologies:</b> React, TensorFlow, Keras, TensorFlow.js</div>
+<div class="plinks"><a class="live" href="https://dermalyze-n1kg.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shrinidhideepa8-cmd/dermalyze" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article>
+<article class="proj" data-k="iot" style="--th:#e6f3f0;--pc:#1d7a72"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150"><rect x="70" y="30" width="44" height="80" rx="6" fill="#fff" stroke="#ddd3d8"></rect><rect x="76" y="66.6" width="32" height="37.400000000000006" rx="3" fill="#6b2f63" opacity="0.85"></rect><text x="92" y="128" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#55607a">pH</text><rect x="140" y="30" width="44" height="80" rx="6" fill="#fff" stroke="#ddd3d8"></rect><rect x="146" y="76.8" width="32" height="27.200000000000003" rx="3" fill="#6b2f63" opacity="0.85"></rect><text x="162" y="128" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#55607a">TDS</text><rect x="210" y="30" width="44" height="80" rx="6" fill="#fff" stroke="#ddd3d8"></rect><rect x="216" y="56.400000000000006" width="32" height="47.599999999999994" rx="3" fill="#a86b0c" opacity="1"></rect><text x="232" y="128" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#55607a">Turb</text><rect x="280" y="30" width="44" height="80" rx="6" fill="#fff" stroke="#ddd3d8"></rect><rect x="286" y="70" width="32" height="34" rx="3" fill="#6b2f63" opacity="0.85"></rect><text x="302" y="128" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#55607a">Temp</text></svg></div><div class="pbody">
+<div><h3>BlueSentinel: IoT Water Quality Monitoring</h3><div class="when">Team project · May 2026</div></div>
+<p>A real-time water quality monitoring system with a live dashboard.</p>
+<ul><li>Led a team of three to integrate pH, TDS, turbidity and temperature sensors with an Arduino UNO.</li><li>Cross-validates sensor readings to distinguish sensor faults from real contamination, achieving 90% detection accuracy.</li></ul>
+<div class="tech"><b>Technologies:</b> Arduino UNO, C++, JavaScript, Chart.js</div>
+<div class="plinks"><a href="https://github.com/shrinidhideepa8-cmd/BLUESENTINEL" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article>
+<article class="proj" data-k="ml" style="--th:#f5ecf3;--pc:#6b2f63"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 400 150"><rect x="40" y="40" width="320" height="70" fill="#23202b"></rect><rect x="48" y="46" width="16" height="6" fill="#fff"></rect><rect x="48" y="98" width="16" height="6" fill="#fff"></rect><rect x="80" y="46" width="16" height="6" fill="#fff"></rect><rect x="80" y="98" width="16" height="6" fill="#fff"></rect><rect x="112" y="46" width="16" height="6" fill="#fff"></rect><rect x="112" y="98" width="16" height="6" fill="#fff"></rect><rect x="144" y="46" width="16" height="6" fill="#fff"></rect><rect x="144" y="98" width="16" height="6" fill="#fff"></rect><rect x="176" y="46" width="16" height="6" fill="#fff"></rect><rect x="176" y="98" width="16" height="6" fill="#fff"></rect><rect x="208" y="46" width="16" height="6" fill="#fff"></rect><rect x="208" y="98" width="16" height="6" fill="#fff"></rect><rect x="240" y="46" width="16" height="6" fill="#fff"></rect><rect x="240" y="98" width="16" height="6" fill="#fff"></rect><rect x="272" y="46" width="16" height="6" fill="#fff"></rect><rect x="272" y="98" width="16" height="6" fill="#fff"></rect><rect x="304" y="46" width="16" height="6" fill="#fff"></rect><rect x="304" y="98" width="16" height="6" fill="#fff"></rect><rect x="336" y="46" width="16" height="6" fill="#fff"></rect><rect x="336" y="98" width="16" height="6" fill="#fff"></rect><rect x="58" y="58" width="60" height="34" rx="3" fill="#4a3a52"></rect><rect x="134" y="58" width="60" height="34" rx="3" fill="#6b2f63"></rect><rect x="210" y="58" width="60" height="34" rx="3" fill="#4a3a52"></rect><rect x="286" y="58" width="60" height="34" rx="3" fill="#4a3a52"></rect><circle cx="164" cy="75" r="9" fill="#fff"></circle><path d="M159 77 q5 5 10 0" stroke="#6b2f63" stroke-width="2" fill="none"></path></svg></div><div class="pbody">
+<div><h3>The Final Flick: Emotion-Aware Movie Recommender</h3><div class="when">Team project · December 2025</div></div>
+<p>A movie recommendation app that detects the user's mood from a photo or webcam.</p>
+<ul><li>Facial emotion recognition across 7 emotions using a Vision Transformer model.</li><li>Recommends films to match or improve the user's mood, with watchlist and movie roulette features.</li></ul>
+<div class="tech"><b>Technologies:</b> Python, Streamlit, PyTorch, Hugging Face Transformers</div>
+<div class="plinks"><a href="https://github.com/shrinidhideepa8-cmd/Final-Flick" target="_blank" rel="noopener">Source code</a></div>
+</div>
+</article></div>
+    <div class="upcoming">
+      <h3>Currently in design</h3>
+      <ul>
+        <li><b>ISL Learning Assistant:</b> an app to teach around 25 everyday Indian Sign Language signs with real-time MediaPipe hand-tracking feedback.</li>
+        <li><b>Small-Steps Recovery Companion:</b> a privacy-first mobile app that suggests small daily steps for low mood, with check-ins and helpline links.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills" id="skills-grid"><div class="sk" style="--sc:#6b2f63"><h3>Programming Languages</h3><ul class="pills"><li>Python</li><li>JavaScript</li><li>Java</li><li>C/C++</li><li>SQL</li></ul></div><div class="sk" style="--sc:#1d7a72"><h3>Web Development</h3><ul class="pills"><li>React</li><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Flask</li><li>Socket.IO</li><li>HTML5</li><li>CSS3</li></ul></div><div class="sk" style="--sc:#a86b0c"><h3>Machine Learning</h3><ul class="pills"><li>Scikit-learn</li><li>TensorFlow</li><li>Keras</li><li>TensorFlow.js</li><li>PyTorch</li><li>OpenCV</li><li>MediaPipe</li><li>Pandas</li></ul></div><div class="sk" style="--sc:#6b2f63"><h3>Databases</h3><ul class="pills"><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li></ul></div><div class="sk" style="--sc:#1d7a72"><h3>Tools and DevOps</h3><ul class="pills"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Render</li><li>pytest</li><li>Vitest</li></ul></div><div class="sk" style="--sc:#a86b0c"><h3>Embedded and IoT</h3><ul class="pills"><li>Arduino</li><li>Raspberry Pi</li><li>Sensor integration</li><li>C/C++ firmware</li></ul></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="xp">
+      <div>
+        <div class="job"><h3>Pre-Sales Intern</h3><div class="org">Hitachi Systems India, Chennai · June 2026</div><p>Shadowed the full pre-sales cycle, including lead qualification, requirement analysis, solution positioning and product demos, and contributed to technical proposals and client-facing presentations.</p></div>
+        <div class="job"><h3>AI/ML Intern</h3><div class="org">CodeBind Technologies, Coimbatore · June 2025</div><p>Built the first version of the Dermalyze skin disease classifier end to end, covering data preparation, model training, evaluation and performance tuning.</p></div>
+      </div>
+      <div class="col">
+        <h3 class="sub">Education</h3>
+        <div class="edu"><b>B.Tech, Computer Science and Business Systems</b><span>Thiagarajar College of Engineering, Madurai · 2024 to 2028 · CGPA 8.67</span></div>
+        <h3 class="sub" style="margin-top:28px">Leadership</h3>
+        <ul><li>Joint Treasurer, CSBS Association</li><li>Class Representative</li><li>Volunteer, Youth Red Cross</li><li>Team lead for BlueSentinel and The Final Flick</li></ul>
+        <h3 class="sub" style="margin-top:28px">Certifications</h3>
+        <ul><li>HTML5, CSS3 and JavaScript, Infosys Springboard</li><li>Deep Learning for Beginners, Simplilearn</li><li>Python Libraries for Data Science, Simplilearn</li><li>Introduction to Python OpenCV, Simplilearn</li><li>Analytics for Decision Making, SWAYAM Plus</li></ul>
+        <p style="margin-top:10px"><a href="https://github.com/shrinidhideepa8-cmd/certificates-and-achievements">See the certificates</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="ct">
+      <p>I am open to internship opportunities in software engineering and machine learning. Feel free to reach out by email or connect with me on LinkedIn.</p>
+      <div class="cards">
+        <button type="button" id="copy">Email <span id="mail">shrinidhideepa8@gmail.com</span></button>
+        <a href="https://linkedin.com/in/shrinidhi-s-k" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/shrinidhi-s-k</span></a>
+        <a href="https://github.com/shrinidhideepa8-cmd" target="_blank" rel="noopener">GitHub <span>github.com/shrinidhideepa8-cmd</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Shrinidhi S K · Practice and notes on GitHub: <a href="https://github.com/shrinidhideepa8-cmd/dsa-practice">DSA</a>, <a href="https://github.com/shrinidhideepa8-cmd/sql-practice">SQL</a>, <a href="https://github.com/shrinidhideepa8-cmd/ml-ai-notes">ML notes</a>, <a href="https://github.com/shrinidhideepa8-cmd/mini-tools">mini tools</a></div></footer>
+
+<script>
+// Project filter tabs
+var tabs=document.querySelectorAll('.tab');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+  var f=t.dataset.f;
+  tabs.forEach(function(x){x.setAttribute('aria-pressed',String(x===t))});
+  document.querySelectorAll('.proj').forEach(function(a){a.hidden=!(f==='all'||a.dataset.k.split(' ').indexOf(f)>-1)});
+})});
+// Highlight the menu link for the section on screen
+var navl=document.querySelectorAll('nav .links a');
+var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){navl.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(function(x){spy.observe(x)});
+// Copy email button
+var cp=document.getElementById('copy');
+cp.addEventListener('click',function(){
+  var m=document.getElementById('mail');
+  navigator.clipboard.writeText('shrinidhideepa8@gmail.com').then(function(){m.textContent='Copied to clipboard'},function(){});
+  setTimeout(function(){m.textContent='shrinidhideepa8@gmail.com'},2000);
+});
+</script>
+</body></html>
