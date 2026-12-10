@@ -9,7 +9,7 @@ My personal portfolio. It lists my projects with links to the live apps and the 
 - **Projects:** Finzen, BrainBuddy, SkillBridge, Dermalyze, BlueSentinel and The Final Flick, with a filter for ML, web and IoT
 - **Skills:** languages, web, ML, databases, tools and embedded
 - **Experience:** internships at Hitachi Systems India and CodeBind Technologies
-- **Education, leadership and certificates**
+- **Education, leadership and certificates:** a "View certificates" button opens a gallery of every certificate, with the PDF one click away
 - **Contact:** email, LinkedIn and GitHub
 
 ## How it's built
@@ -20,7 +20,10 @@ One `index.html` with plain HTML, CSS and a few lines of JavaScript (project fil
 index.html          the whole page
 assets/photo.jpg    profile photo
 assets/favicon.svg  tab icon
+certificates/       each certificate as PDF, plus a preview image and a thumbnail
 ```
+
+To add a certificate: put the PDF in `certificates/`, make a preview (`pdftoppm -r 110 -jpeg -singlefile cert.pdf certificates/name`) and a small `name-thumb.jpg`, then add one `<button class="cert" ...>` line in the gallery in `index.html`.
 
 ## Run it locally
 
